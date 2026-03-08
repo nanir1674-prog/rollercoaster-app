@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roller Coaster Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Roller Coaster Builder</h1>
+      <p class="subtitle">Design your track, then take it for a spin!</p>
+    </header>
+
+    <div id="toolbar">
+      <div class="btn-group">
+        <button id="btnBuild" class="btn btn-blue active">Build Track</button>
+        <button id="btnTest"  class="btn btn-green">Test Ride!</button>
+        <button id="btnReset" class="btn btn-orange">Reset Ride</button>
+        <button id="btnClear" class="btn btn-red">Clear Track</button>
+      </div>
+      <div id="status-bar">
+        <span id="status">Click the canvas to place track nodes. Start high for speed!</span>
+      </div>
+    </div>
+
+    <div id="canvas-wrap">
+      <canvas id="canvas" width="900" height="520"></canvas>
+    </div>
+
+    <div id="info-bar">
+      <div class="info-item">
+        <span class="info-label">Speed</span>
+        <span id="speedVal">0</span>
+        <span class="info-unit">px/s</span>
+      </div>
+      <div class="info-item">
+        <span class="info-label">Nodes</span>
+        <span id="nodeCount">0</span>
+      </div>
+      <div class="info-item">
+        <span class="info-label">Mode</span>
+        <span id="modeLabel">Build</span>
+      </div>
+    </div>
+
+    <div id="legend">
+      <span class="legend-item"><span class="dot green"></span> Start</span>
+      <span class="legend-item"><span class="dot blue"></span> Waypoint</span>
+      <span class="legend-item"><span class="dot red"></span> End</span>
+      <span class="legend-tip">Tip: Drag any node to reshape the track</span>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
