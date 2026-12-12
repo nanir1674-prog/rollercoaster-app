@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Banana Splits episode guide</title>
+<meta name="claude:search" content="A fan episode guide to The Banana Splits on TV: the first season of The Banana Splits Adventure Hour from 1968, the 2008 revival shorts, and the cancelled 2016 pilot. Visitors browse and search a table of season one shows with air dates, cartoon segments and Danger Island chapters. Bright yellow and red retro poster style with a sundae illustration.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff6d6,#1d1206);--ink:light-dark(#2a1606,#fff1cc);
+--yel:#ffd21f;--red:#e8352b;--pink:#ff8fb1;--choc:#5a2e0e;
+--card:light-dark(#fffdf4,#2b1c0c);--line:light-dark(#ecd99a,#4a3416);--mute:light-dark(#6b4a24,#d9c08a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0 0 .4em}
+h2{font-size:clamp(30px,5vw,46px)}h3{font-size:22px}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+html{scroll-padding-top:72px}.scroll{overflow-x:auto}
+
+header.hero{background:var(--yel);color:#2a1606;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;padding-block:40px 0}
+.hero h1{font-size:clamp(40px,7vw,76px);color:var(--red);text-shadow:3px 3px 0 #2a1606}
+.hero p{font-size:18px;max-width:34em}
+.hero svg{width:100%;height:auto;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 32px}
+.chips a{background:#2a1606;color:var(--yel);text-decoration:none;font-weight:800;padding:11px 18px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.chips a:hover,.chips a:focus-visible{background:var(--red);color:#fff;outline:3px solid #2a1606}
+nav.bar{position:sticky;top:0;z-index:5;background:var(--red);color:#fff}
+nav.bar .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:8px}
+nav.bar a{flex:none;color:#fff;text-decoration:none;font-weight:800;padding:8px 14px;border-radius:999px}
+nav.bar a:hover,nav.bar a:focus-visible{background:#fff;color:var(--red)}
+@media(max-width:900px){nav.bar{position:static}.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:440px;margin:0 auto}}
+
+section{padding:56px 0;border-bottom:6px solid var(--yel)}
+.era{display:inline-block;background:var(--red);color:#fff;font-weight:800;padding:4px 12px;border-radius:6px;margin-bottom:12px}
+.lead{font-size:18px;max-width:46em}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin:26px 0}
+.fact{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:16px}
+.fact b{display:block;font-family:"Bowlby One",Impact,sans-serif;font-weight:400;font-size:30px;color:var(--red);line-height:1.1}
+.fact span{color:var(--mute);font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
+
+.segs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:10px 0 30px}
+.seg{border-left:6px solid var(--c);background:var(--card);padding:12px 14px;border-radius:0 12px 12px 0}
+.seg strong{display:block}.seg small{color:var(--mute);font-size:14px}
+
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:8px 0 14px}
+.tools input{font:inherit;font-size:16px;padding:10px 14px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);min-height:44px;flex:1 1 260px}
+.tools input:focus-visible{outline:3px solid var(--red);outline-offset:1px}
+.tools output{color:var(--mute);font-size:15px}
+table{border-collapse:collapse;width:100%;background:var(--card);border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--choc);color:#fff4d6;font-weight:800}
+td.n{font-family:"Bowlby One",Impact,sans-serif;color:var(--red);font-size:20px;white-space:nowrap}
+td .unk{color:var(--mute);font-style:italic}
+td .note{display:block;color:var(--mute);font-size:14px}
+.di{display:inline-block;background:var(--yel);color:#2a1606;font-weight:800;border-radius:6px;padding:0 8px;white-space:nowrap}
+.small{font-size:14px;color:var(--mute)}
+
+.steps{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:14px 0;border-top:2px dashed var(--line)}
+.steps time{font-weight:800;color:var(--red)}
+@media(max-width:520px){.steps li{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+.timeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:28px 0 6px;border-radius:14px;overflow:hidden}
+.timeline a{padding:16px;text-decoration:none;color:#2a1606;background:var(--c)}
+.timeline a b{display:block;font-family:"Bowlby One",Impact,sans-serif;font-weight:400;font-size:28px}
+@media(max-width:640px){.timeline{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+footer{background:var(--choc);color:#fff4d6;padding:40px 0}
+footer h3{color:var(--yel)}
+footer ul{padding-left:1.2em;columns:2 280px}footer li{margin-bottom:6px;break-inside:avoid}
+footer a{color:#ffe68a}
+
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:2px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:9em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;white-space:normal;font-weight:800;font-family:Nunito,sans-serif;font-size:13px;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>The Banana Splits on TV</h1>
+      <p>A fan guide to the band's three TV eras: the first season of <em>The Banana Splits Adventure Hour</em> (1968–69), the 2008 revival shorts, and the 2016 pilot that never aired.</p>
+      <div class="chips">
+        <a href="#s1968">1968: Season 1</a>
+        <a href="#s2008">2008: Revival</a>
+        <a href="#s2016">2016: Pilot</a>
+      </div>
+    </div>
+    <svg viewBox="0 0 440 360" role="img" aria-label="A banana split sundae with four scoops, one for each band member: Fleegle, Bingo, Drooper and Snorky">
+      <ellipse cx="220" cy="330" rx="200" ry="22" fill="#2a1606" opacity=".15"/>
+      <!-- boat dish -->
+      <path d="M30 230 Q220 250 410 230 L370 310 Q220 330 70 310 Z" fill="#e8352b" stroke="#2a1606" stroke-width="5"/>
+      <path d="M60 268 Q220 284 380 268" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="14 12" opacity=".8"/>
+      <!-- bananas -->
+      <path d="M22 222 Q60 160 140 200 Q220 236 300 205 Q370 180 418 214 Q370 236 300 236 Q220 246 140 236 Q60 226 22 222 Z" fill="#ffe36b" stroke="#2a1606" stroke-width="5"/>
+      <!-- scoops -->
+      <g stroke="#2a1606" stroke-width="5">
+        <circle cx="95" cy="170" r="48" fill="#ff8fb1"/>
+        <circle cx="180" cy="150" r="52" fill="#8a4b1c"/>
+        <circle cx="268" cy="152" r="52" fill="#fff4d6"/>
+        <circle cx="350" cy="172" r="46" fill="#9ad66b"/>
+      </g>
+      <!-- sauce drips -->
+      <path d="M130 120 Q180 96 230 118 Q280 98 320 124 L316 140 Q300 150 290 136 Q270 150 252 134 Q232 154 214 132 Q196 152 178 132 Q160 150 146 134 Z" fill="#5a2e0e" opacity=".9"/>
+      <!-- cream and cherry -->
+      <path d="M190 104 Q200 70 224 66 Q248 70 258 104 Z" fill="#fffdf4" stroke="#2a1606" stroke-width="5"/>
+      <circle cx="226" cy="54" r="16" fill="#e8352b" stroke="#2a1606" stroke-width="5"/>
+      <path d="M230 40 Q238 18 258 10" fill="none" stroke="#2a1606" stroke-width="5"/>
+      <!-- labels -->
+      <g font-family="Bowlby One, Impact, sans-serif" font-size="17" text-anchor="middle" fill="#2a1606">
+        <text x="95" y="176">FLEEGLE</text>
+        <text x="180" y="166" fill="#fff4d6">BINGO</text>
+        <text x="268" y="166">DROOPER</text>
+        <text x="350" y="178">SNORKY</text>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<nav class="bar" aria-label="Sections"><div class="wrap">
+  <a href="#s1968">1968 Season 1</a><a href="#episodes">Episode list</a><a href="#s2008">2008 revival</a><a href="#s2016">2016 pilot</a><a href="#after">After 2016</a><a href="#sources">Sources</a>
+</div></nav>
+
+<main>
+<section id="s1968">
+  <div class="wrap">
+    <span class="era">1968–1969 · NBC</span>
+    <h2>Season 1: The Banana Splits Adventure Hour</h2>
+    <p class="lead">Hanna-Barbera's hour-long Saturday morning show premiered on NBC on September 7, 1968. Four costumed band members — Fleegle the beagle, Bingo the gorilla, Drooper the lion and Snorky the elephant — hosted comedy sketches and songs, linking cartoon and live-action segments. The first season ran 18 shows, ending in January 1969.</p>
+    <div class="facts">
+      <div class="fact"><b>Sep 7, 1968</b><span>Premiere on NBC</span></div>
+      <div class="fact"><b>18</b><span>Shows in season 1</span></div>
+      <div class="fact"><b>36</b><span>Danger Island chapters, two a show</span></div>
+      <div class="fact"><b>Jan 1969</b><span>Season 1 finale</span></div>
+    </div>
+
+    <h3>What was in each show</h3>
+    <div class="segs">
+      <div class="seg" style="--c:#e8352b"><strong>The Banana Splits</strong><small>Host segments: the band's sketches, songs and music clips.</small></div>
+      <div class="seg" style="--c:#ffd21f"><strong>Arabian Knights</strong><small>Cartoon, one episode a show (18 in all).</small></div>
+      <div class="seg" style="--c:#ff8fb1"><strong>The Three Musketeers</strong><small>Cartoon, one episode a show (18 in all).</small></div>
+      <div class="seg" style="--c:#9ad66b"><strong>Danger Island</strong><small>Live-action cliffhanger serial, two chapters a show.</small></div>
+      <div class="seg" style="--c:#8a4b1c"><strong>Micro Ventures</strong><small>A shorter cartoon segment in some shows.</small></div>
+    </div>
+    <p class="small">Late in the season the band's costumes were redesigned, starting with “The Great Banana Splits Buggy Race” in the next-to-last show. <em>The Hillbilly Bears</em> is listed in some guides but, by most accounts, joined in season 2.</p>
+
+    <div id="episodes">
+      <h3>Season 1 episode list</h3>
+      <div class="tools">
+        <label for="q" class="small" style="flex:none">Search</label>
+        <input id="q" type="search" placeholder="Title, date or chapter, e.g. Ransom, December, 21" autocomplete="off">
+        <output id="count" for="q"></output>
+      </div>
+      <table class="stack" id="eps">
+        <thead><tr><th>Show</th><th>First aired</th><th>Arabian Knights</th><th>Three Musketeers</th><th>Danger Island</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <p class="small">Air dates follow NBC's weekly Saturday schedule. Episode guides disagree on the last two dates and on some segment pairings; those differences are noted in the rows. Cartoon titles marked “not confirmed” weren't consistent across the sources used, so they're left blank rather than guessed.</p>
+    </div>
+  </div>
+</section>
+
+<section id="s2008">
+  <div class="wrap">
+    <span class="era">2008 · Cartoon Network &amp; Boomerang</span>
+    <h2>2008: The Banana Splits return</h2>
+    <p class="lead">Warner Bros. revived the band 40 years after its debut. Instead of a full hour, the revival was built around short comedy segments starring the four Splits, with new songs and music videos woven into them.</p>
+    <div class="facts">
+      <div class="fact"><b>Up to 130</b><span>Comedy shorts announced</span></div>
+      <div class="fact"><b>1½–2½ min</b><span>Length of each short</span></div>
+      <div class="fact"><b>Sep 2, 2008</b><span>Start on Boomerang</span></div>
+      <div class="fact"><b>Weekdays</b><span>Airing Monday to Friday</span></div>
+    </div>
+    <div class="cols">
+      <div>
+        <h3>What came with it</h3>
+        <ul class="steps">
+          <li><time>Shorts</time><span>Short comedy segments set to run weekdays on Cartoon Network, also airing on Boomerang between 9 a.m. and 2 p.m.</span></li>
+          <li><time>Music</time><span>New songs and music videos released through Universal Records, on CD and DVD.</span></li>
+          <li><time>Live</time><span>A live stage show, a website and a run of merchandise.</span></li>
+          <li><time>Voices</time><span>Keith Scott voiced Fleegle, Bingo and Drooper.</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>About the episodes</h3>
+        <p>The 2008 material was short-form and wasn't released as numbered episodes, and no complete list of its shorts has been published. Boomerang also kept showing edited versions of the original 1968 shows during this time.</p>
+        <p class="small">If you have a reliable list of the 2008 shorts, it could be added here.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="s2016">
+  <div class="wrap">
+    <span class="era">2016 · Unaired pilot</span>
+    <h2>2016: The pilot that never aired</h2>
+    <p class="lead">In 2016 a new live-action <em>Banana Splits!</em> reboot got as far as a filmed pilot. It was cancelled before it aired, and only fragments have surfaced.</p>
+    <div class="cols">
+      <ul class="steps">
+        <li><time>Who</time><span>Developed with Christian Jacobs, co-creator of <em>Yo Gabba Gabba!</em> and <em>The Aquabats</em>, through his company Awesome Forces.</span></li>
+        <li><time>Oct 18–22</time><span>The pilot was filmed in October 2016, with a few days on location at Castle Park in Riverside, California.</span></li>
+        <li><time>Aim</time><span>A crew member described it as keeping the spirit of the original show while making it work for today's kids.</span></li>
+        <li><time>Fate</time><span>Cancelled. No official reason has been published.</span></li>
+      </ul>
+      <div>
+        <h3>What survives</h3>
+        <p>The pilot is classed as partially found: a short clip was posted online, along with a photo of the band's drum kit and a behind-the-scenes shot of Bingo. The full pilot has never been released.</p>
+        <p class="small">Most details come from the Lost Media Wiki, a community-run site, so treat them as unconfirmed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="after">
+  <div class="wrap">
+    <h2>The band on TV, 1968 to 2019</h2>
+    <div class="timeline">
+      <a href="#s1968" style="--c:#ffd21f"><b>1968</b>Adventure Hour debuts on NBC</a>
+      <a href="#s2008" style="--c:#ff8fb1"><b>2008</b>Revival shorts on Cartoon Network and Boomerang</a>
+      <a href="#s2016" style="--c:#9ad66b"><b>2016</b>Live-action pilot filmed, then cancelled</a>
+      <a href="#after" style="--c:#f2c48d"><b>2019</b>The Banana Splits Movie, a horror film for Syfy</a>
+    </div>
+    <p class="lead">After the 2016 pilot was dropped, the characters came back in a very different form: on February 19, 2019, Warner Bros. announced <em>The Banana Splits Movie</em>, an R-rated comedy-horror film in which the band are killer robots. It premiered on Syfy later that year.</p>
+  </div>
+</section>
+</main>
+
+<footer id="sources">
+  <div class="wrap">
+    <h3>Sources</h3>
+    <ul>
+      <li><a href="https://thetvdb.com/series/the-banana-splits-adventure-hour/seasons/official/1">TheTVDB: season 1</a></li>
+      <li><a href="https://www.tvguide.com/tvshows/the-banana-splits-adventure-hour/episodes-season-1/1030184006/">TV Guide: season 1 episodes</a></li>
+      <li><a href="https://www.themoviedb.org/tv/23652-the-banana-splits-adventure-hour/season/1">TMDB: season 1</a></li>
+      <li><a href="https://www.tvmaze.com/shows/4049/the-banana-splits-adventure-hour/episodeguide">TVMaze episode guide</a></li>
+      <li><a href="https://hanna-barbera.fandom.com/wiki/The_Banana_Splits_Adventure_Hour">Hanna-Barbera Wiki</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/The_Banana_Splits">Wikipedia: The Banana Splits</a></li>
+      <li><a href="https://kidscreen.com/?p=6306">Kidscreen: The Banana Splits are back (2008)</a></li>
+      <li><a href="https://www.awn.com/news/banana-splits-return">AWN: Banana Splits return (2008)</a></li>
+      <li><a href="https://lostmediawiki.com/The_Banana_Splits!_(partially_found_pilot_for_cancelled_%22Banana_Splits%22_reboot;_2016)">Lost Media Wiki: the 2016 pilot</a></li>
+      <li><a href="https://tvline.com/2019/02/19/the-banana-splits-reboot-syfy-horror-movie/">TVLine: the 2019 horror film</a></li>
+    </ul>
+    <p class="small" style="color:#e9cf9a">An unofficial fan guide. The Banana Splits and related names belong to their owners.</p>
+  </div>
+</footer>
+
+<script>
+{
+const dates=["Sep 7, 1968","Sep 14, 1968","Sep 21, 1968","Sep 28, 1968","Oct 5, 1968","Oct 12, 1968","Oct 19, 1968","Oct 26, 1968","Nov 2, 1968","Nov 9, 1968","Nov 16, 1968","Nov 23, 1968","Nov 30, 1968","Dec 7, 1968","Dec 14, 1968","Dec 21, 1968","Dec 28, 1968","Jan 4, 1969"];
+const known={
+  1:{ak:"Joining of the Knights",tm:"The Littlest Musketeer",note:"Series premiere"},
+  2:{ak:"The Ransom",tm:"The Jewel of India"},
+  9:{ak:"The Sultan's Plot",tm:"The Evil Falconer",note:"Pairing per TV Guide; TheTVDB places “The Evil Falconer” in show 18"},
+  17:{note:"Costume redesign debuts with “The Great Banana Splits Buggy Race”. TheTVDB dates this show Dec 28, 1968; TV Guide and TVMaze say Jan 4, 1969"},
+  18:{note:"Season finale. Some guides date it Jan 11, 1969"}
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const unk='<span class="unk">not confirmed</span>';
+const eps=dates.map((d,i)=>{const n=i+1,k=known[n]||{};return{n,d,ak:k.ak||"",tm:k.tm||"",note:k.note||"",di:[2*n-1,2*n]}});
+const body=document.querySelector('#eps tbody'),q=document.getElementById('q'),count=document.getElementById('count');
+function render(){
+  const t=q.value.trim().toLowerCase();
+  const rows=eps.filter(e=>!t||[e.n,e.d,e.ak,e.tm,e.note,"chapter "+e.di.join(" ")].join(" ").toLowerCase().includes(t));
+  body.innerHTML=rows.map(e=>`<tr><td class="n">${e.n}</td><td>${esc(e.d)}${e.note?`<span class="note">${esc(e.note)}</span>`:""}</td><td>${e.ak?esc(e.ak):unk}</td><td>${e.tm?esc(e.tm):unk}</td><td><span class="di">Ch. ${e.di[0]}</span> <span class="di">Ch. ${e.di[1]}</span></td></tr>`).join('')||'<tr><td colspan="5">No shows match that search.</td></tr>';
+  count.textContent=`${rows.length} of ${eps.length} shows`;
+}
+q.addEventListener('input',render);
+render();
+}
+</script>
+</body>
+</html>
